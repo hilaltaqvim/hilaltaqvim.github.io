@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /uz-cyrl/admin
+Disallow: /tr/admin
+
+Sitemap: https://hilaltaqvim.github.io/sitemap.xml
